@@ -1,0 +1,14 @@
+What is Object.freeze() and Object.seal() in JavaScript?
+
+  In JavaScript, Object.freeze() and Object.seal() are static methods used to control the mutability of an object.
+
+  1. Object.freeze()
+    - The Object.freeze() method freezes an object, which means it prevents any type modifications to the object. This includes adding new properties, deleting existing properties, or changing the values of existing properties.
+    - Once an object is frozen, it becomes immutable. Any attempt to modify a frozen object will fail silently in non-strict mode or throw a TypeError in strict mode.
+
+  2. Object.seal()
+    - The Object.seal() method seals an object, which means it prevents new properties from being added to the object and marks all existing properties as non-configurable. However, it still allows modification of existing property values.
+    - Once an object is sealed, we cannot add or delete properties, but we can change the values of existing properties.
+
+  In summary:
+    - Object.freeze() makes an object completely immutable, while Object.seal() allows modification of existing properties but prevents adding or deleting properties.

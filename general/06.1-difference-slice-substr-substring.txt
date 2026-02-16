@@ -1,0 +1,20 @@
+What is the difference between slice(), substr(), and substring() methods in JavaScript?
+
+  In JavaScript, slice(), substr(), and substring() are all string methods used to extract parts of a string, but they differ in their parameters and behavior.
+
+  1. slice(startIndex, endIndex)
+    - The slice() method extracts a section of a string and returns it as a new string.
+    - It takes two parameters: startIndex (the index to start extraction) and endIndex (the index to end extraction, not included).
+    - If endIndex is omitted, it extracts until the end of the string.
+    - It can accept negative indices, which count from the end of the string.
+
+  2. substr(startIndex, length)
+    - The substr() method also extracts a section of a string but takes different parameters: startIndex (the index to start extraction) and length (the number of characters to extract).
+    - If length is omitted, it extracts until the end of the string.
+    - It can also accept negative startIndex, which counts from the end of the string.
+
+  3. substring(startIndex, endIndex)
+    - The substring() method is similar to slice() but does not accept negative indices.
+    - It takes two parameters: startIndex (the index to start extraction) and endIndex (the index to end extraction, not included).
+    - If endIndex is omitted, it extracts until the end of the string.
+    - If startIndex is greater than endIndex, it swaps them before extracting.

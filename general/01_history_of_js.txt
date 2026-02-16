@@ -1,0 +1,29 @@
+Why JavaScript Was Created?
+
+  JavaScript was created in 1995 within 10 days by Brendan Eich while he was working at Netscape Communications Corporation.
+  
+  The primary reason for its creation was to enable web developers to build interactive and dynamic content on web pages.
+
+  Initially, it was named "Mocha" but was later changed to "LiveScript". And finally to "JavaScript" since Java was a very popular language in the 90s.
+
+  At that time, the web was mostly static, and users could not perform even simple tasks such as basic mathematical calculations or form validation without relying entirely on server-side processing.
+  
+  Marc Andreessen, the co-founder of Netscape, believed that since the user’s computer had enough power to handle certain tasks, the browser should be able to run a scripting language directly.
+
+  Therefore, he wanted a lightweight language that could run in the browser and provide a more interactive and engaging user experience, which led to the creation of JavaScript.
+
+
+
+What is JavaScript?
+
+  JavaScript is a high-level, programming language that is widely used for client-side web development.
+  It allows developers to create interactive elements on web pages, such as form validation, animations, and dynamic content updates without requiring a page reload.
+
+  Over time, JavaScript has evolved into a versatile language that can also be used for server-side development with the help of NodeJS, mobile app development React Native, and even desktop applications with the help of ElectronJS.
+
+  Today, JavaScript is one of the most popular programming languages in the world and remains an essential part of modern web development.
+
+
+  What do you mean by JIT Compiled?
+
+    “JIT compiled means the program is first run by an interpreter, and then during execution, the JavaScript engine detects hot code meaning the statements that are frequently executed by the interpreter and compiles it into optimized machine code. This runtime compilation improves performance without requiring Full compilation process / AOT (ahead-of-time compilation.)”

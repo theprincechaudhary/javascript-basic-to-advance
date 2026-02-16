@@ -1,0 +1,147 @@
+Object methods in JavaScript are functions that are associated with an object and can be called on that object.
+They are defined as properties of the object and can perform various operations related to the object.
+
+Here are some commonly used object methods:
+
+  Static Object Methods:
+
+  1. Object.keys(obj): This method returns an array of a given object's own enumerable property names.
+    Example:
+    const obj = { a: 1, b: 2, c: 3 };
+    const keys = Object.keys(obj); // keys is ['a', 'b', 'c']
+
+
+  2. Object.values(obj): This method returns an array of a given object's own enumerable property values.
+    Example:
+    const obj = { a: 1, b: 2, c: 3 };
+    const values = Object.values(obj); // values is [1, 2, 3]
+
+
+  3. Object.entries(obj): This method returns an array of a given object's own enumerable string-keyed property [key, value] pairs.
+    Example:
+    const obj = { a: 1, b: 2, c: 3 };
+    const entries = Object.entries(obj); // entries is [['a', 1], ['b', 2], ['c', 3]]
+
+  
+  4. Object.assign(target, ...sources): This method copies all enumerable own properties from one or more source objects to a target object. And it returns the same target object.
+    Example:
+    const target = { a: 1 };
+    const source = { b: 2, c: 3 };
+
+    const result = Object.assign(target, source); // target becomes { a: 1, b: 2, c: 3 }, result is { a: 1, b: 2, c: 3 }
+    This method modifies the target object and returns it, which is { a: 1, b: 2, c: 3 } in this case. The result variable will also reference the same modified target object.
+
+
+  5. Object.create(proto, [propertiesObject]): This method creates a new object and assigns the specified object in its prototype object.
+    Example:
+    const proto = { greet() { return 'Hello'; } };
+    const obj = Object.create(proto);
+    console.log(obj.greet()); // Output: Hello
+
+    In the above example, we define an object proto with a method greet. We then create a new object obj using Object.create and set proto as its prototype. This allows obj to access the greet method defined in proto, demonstrating prototypal inheritance in JavaScript.
+    In this example, we create a new object obj that has proto as its prototype. The obj can access the greet method defined in proto.
+
+  
+  6. Object.freeze(obj): This method freezes an object, preventing new properties from being added to it, existing properties from being removed, and existing properties from being changed. It returns the frozen object.
+    Example:
+    const obj = { a: 1 };
+    Object.freeze(obj);
+    obj.a = 2; // This will not change the value of a
+    console.log(obj.a); // Output: 1
+    In this example, we freeze the object obj, which means that any attempt to modify its properties will fail. The value of 'a' remains 1 even after trying to change it to  2.
+  
+  7. Object.seal(obj): This method seals an object, preventing new properties from being added to it and marking all existing properties as non-configurable. However, it allows existing properties to be modified. It returns the sealed object.
+    Example:
+    const obj = { a: 1 };
+    Object.seal(obj);
+    obj.a = 2; // This will change the value of a
+    console.log(obj.a); // Output: 2
+    obj.b = 3; // This will not add a new property b
+    console.log(obj.b); // Output: undefined
+    In this example, we seal the object obj, which means that we can modify existing properties (like changing 'a' to 2), but we cannot add new properties (like 'b'), which remains undefined.
+  
+
+  8. Object.is(value1, value2): This method determines whether two values are the same value. It is similar to the strict equality operator (===) but with some differences in handling special cases like NaN and -0.
+    Example:
+    console.log(Object.is(1, 1)); // Output: true
+    console.log(Object.is(NaN, NaN)); // Output: true
+    console.log(Object.is(0, -0)); // Output: false
+    In this example, Object.is correctly identifies that 1 and 1 are the same value, that NaN is the same as NaN, and that 0 and -0 are not the same value, which is a distinction that the strict equality operator does not make.
+
+
+  9. Object.groupBy(array, callback): This method groups the elements of an array based on the result of a callback function and returns an object where the keys are the group names and the values are arrays of grouped elements.
+    Example:
+    const people = [
+      { name: 'Alice', age: 25 },
+      { name: 'Bob', age: 30 },
+      { name: 'Charlie', age: 25 }
+    ];
+
+
+    const groupedByAge = Object.groupBy(people, person => person.age);
+    console.log(groupedByAge);
+    // Output:
+    // {
+    //   25: [{ name: 'Alice', age: 25 }, { name: 'Charlie', age: 25 }],
+    //   30: [{ name: 'Bob', age: 30 }]
+    // }
+    In this example, we use Object.groupBy to group the people array by age. The resulting object has keys for each unique age and values that are arrays of people with that age.
+
+ -----------------------------------------------------------------------------------------------------------------------------------
+
+  Normal Object Methods (defined on the object's prototype):
+
+  1. Object.hasOwnProperty(prop): This method returns a boolean indicating whether the object has the specified property as its own property (as opposed to inheriting it).
+    Example:
+    const obj = { a: 1 };
+    console.log(obj.hasOwnProperty('a')); // Output: true
+    console.log(obj.hasOwnProperty('b')); // Output: false
+    In this example, the hasOwnProperty method checks if the property 'a' exists directly on the obj, which returns true, while it checks for 'b', which does not exist, returning false.
+
+
+  2. Object.isPrototypeOf(obj): This method returns a boolean indicating whether the object is in the prototype chain of another object.
+    Example:
+    const proto = { greet() { return 'Hello'; } };
+    const obj = Object.create(proto);
+    console.log(proto.isPrototypeOf(obj)); // Output: true
+    In this example, the isPrototypeOf method checks if proto is in the prototype chain of obj, which returns true because obj was created with proto as its prototype.
+
+  
+  3. Object.toString(): This method returns a string representation of the object. By default, it returns "[object Object]", but it can be overridden to provide a more specific string representation.
+    Example:
+    const obj = { a: 1, b: 2 };
+    console.log(obj.toString()); // Output: [object Object]
+    In this example, the toString method returns the default string representation of the object, which is "[object Object]". If we wanted to provide a more specific string representation, we could override the toString method in our object definition.
+
+    For example:
+    const user = {
+      firstName: "Anjali",
+      lastName: "Singh",
+      age: 25,
+      toString() {
+        return `${this.firstName} ${this.lastName}, Age: ${this.age}`;
+      }
+    };
+
+    console.log(`Hi, my info ${user}`); // Output: Hi, my into Anjali Singh, Age: 25
+    In this example, we override the toString method in the user object to return a more informative string representation of the user, including their first name, last name, and age. When used template literal to print the user object, JavaScript automatically calls the toString method, resulting in a more descriptive output.
+
+
+    4. Object.valueOf(): This method returns the primitive value of the specified object. By default, it returns the object itself, but it can be overridden to return a different primitive value.
+      Example:
+      const obj = { a: 1, b: 2 };
+      console.log(obj.valueOf()); // Output: { a: 1, b: 2 }
+      In this example, the valueOf method returns the object itself, which is the default behavior. If we wanted to return a different primitive value, we could override the valueOf method in our object definition.
+
+      For example:
+      const user = {
+        firstName: "Anjali",
+        lastName: "Singh",
+        age: 25,
+        valueOf() {
+          return this.age;
+        }
+      };
+
+      console.log(`User's age is ${user}`); // Output: User's age is 25
+      In this example, we override the valueOf method in the user object to return the user's age as a primitive value. When we use the user object in a template literal, JavaScript automatically calls the valueOf method, resulting in the output of the user's age instead of the default object representation

@@ -1,0 +1,7 @@
+In JavaScript There are three types of dialog boxes:
+
+1. Alert Box: It is used to display a message to the user. It only has an "OK" button, and the user cannot interact with the rest of the page until they click "OK". Example: alert("This is an alert box!");
+
+2. Confirm Box: It is used to ask the user for confirmation. It has "OK" and "Cancel" buttons. The function returns true if the user clicks "OK" and false if they click "Cancel". Example: let result = confirm("Are you sure?");
+
+3. Prompt Box: It is used to ask the user for input. It has a text field where the user can enter a value, and "OK" and "Cancel" buttons. The function returns the input value if the user clicks "OK" and null if they click "Cancel". Example: let name = prompt("Please enter your name:");

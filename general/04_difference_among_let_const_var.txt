@@ -1,0 +1,25 @@
+What is the difference between var, let and const?
+
+  In JavaScript var, let, and const are used to declare variables, but they behave differently.
+
+  1. var
+    Variables declared with "var" are function-scoped.
+    They can be redeclared and updated within the same scope.
+    "var" is hoisted and initialized with the value "undefined. This means you can access the variable before its declaration line without causing an error.
+
+    Disadvantage: Since "var" is function-scoped, it does not respect block boundaries (like inside if statements or loops), which makes it bug-prone.
+
+  2. let
+    Variables declared with "let" are block-scoped.
+    They can be updated, but they cannot be redeclared in the same scope.
+    "let" is hoisted but not initialized, so accessing it before declaration causes a ReferenceError due to the Temporal Dead Zone.
+
+  3. const
+    Variables declared with "const" are also block-scoped and must be initialized at the time of declaration.
+    They cannot be updated or redeclared in the same scope.
+    Like "let", "const" is hoisted too but not initialized, and accessing it early results in a ReferenceError.
+
+  In summary:
+    - "var" is function-scoped, can be redeclared and updated, and is hoisted with "undefined".
+    - "let" is block-scoped, can be updated but not redeclared, and is hoisted but not initialized.
+    - "const" is block-scoped, cannot be updated or redeclared, and is hoisted but not initialized.

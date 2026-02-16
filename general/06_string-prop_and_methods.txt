@@ -1,0 +1,138 @@
+String in JS is a primitive data type that represents a sequence of characters. It is used to store and manipulate text in JavaScript. Strings can be created using single quotes (' '), double quotes (" "), or backticks (` `) for template literals.
+
+String are index based, which means that each character in a string has a specific position or index. The index starts from 0 for the first character, 1 for the second character, and so on. We can access individual characters in a string using their index.
+
+String instance methods:
+
+    1. length: This property returns the number of characters in a string. 
+      Example: let str = "Hello"; console.log(str.length); // Output: 5
+
+
+    2. toUpperCase(): This method converts all characters in a string to uppercase. 
+      Example: let str = "Hello"; console.log(str.toUpperCase()); // Output: "HELLO"
+
+
+    3. toLowerCase(): This method converts all characters in a string to lowercase. 
+      Example: let str = "Hello"; console.log(str.toLowerCase()); // Output: "hello"
+
+
+    4. charAt(index): This method returns the character at the specified index in a string. 
+      Example: let str = "Hello"; console.log(str.charAt(1)); // Output: "e"
+
+
+    5. indexOf(substring): This method returns the index of the first occurrence of a specified substring/a world or a letter in a string. If the substring is not found, it returns -1. 
+      Example: let str = "Hello, word"; console.log(str.indexOf("l")); // Output: 2
+
+
+    6. slice(start, end): This method extracts a section of a string and returns it as a new string. The start parameter is the index where the extraction begins, and the end parameter is the index where the extraction ends (not included). 
+      Example: let str = "Hello, world"; console.log(str.slice(0, 5)); // Output: "Hello"
+
+
+    7. replace(searchValue, newValue): This method replaces the first occurrence of a specified value in a string with a new value. 
+      Example: let str = "Hello, world"; console.log(str.replace("world", "JavaScript")); // Output: "Hello, JavaScript"
+
+
+    8. replaceAll(searchValue, newValue): This method replaces all occurrences of a specified value in a string with a new value. 
+      Example: let str = "Hello, world. Hello!"; console.log(str.replaceAll("Hello", "Hi")); // Output: "Hi, world. Hi!"
+
+
+    9. split(separator, limit): This method splits a string into an array of substrings based on a specified separator. 
+      Example: let str = "Hello, world"; console.log(str.split(", ")); // Output: ["Hello", "world"]
+
+
+    10. trim(): This method removes whitespace from both ends of a string. 
+      Example: let str = "   Hello, world!   "; console.log(str.trim()); // Output: "Hello, world!"
+
+
+    11. includes(substring): This method checks if a string contains a specified substring and returns true or false. 
+      Example: let str = "Hello, world"; console.log(str.includes("world")); // Output: true
+
+
+    12. startsWith(substring): This method checks if a string starts with a specified substring and returns true or false.
+    
+      Example: let str = "Hello, world"; console.log(str.startsWith("Hello")); // Output: true
+
+
+    13. endsWith(substring): This method checks if a string ends with a specified substring and returns true or false. 
+      Example: let str = "Hello, world"; console.log(str.endsWith("world")); // Output: true
+
+
+    14. repeat(count): This method constructs and returns a new string which contains the specified number of copies of the string on which it was called, concatenated together. 
+      Example: let str = "Hello"; console.log(str.repeat(3)); // Output: "HelloHelloHello"
+
+
+    15. substring(start, end): This method returns a portion of the string between the start and end indices. 
+      Example: let str = "Hello, world"; console.log(str.substring(0, 5)); // Output: "Hello"
+
+
+    16. toString(): This method returns a string representing the specified object. 
+      Example: let num = 123; console.log(num.toString()); // Output: "123"
+
+
+    17. valueOf(): This method returns the primitive value of a String object. 
+      Example: let strObj = new String("Hello"); console.log(strObj.valueOf()); // Output: "Hello"
+
+
+    18. charCodeAt(index): This method returns the Unicode value of the character at the specified index in a string. 
+      Example: let str = "Hello"; console.log(str.charCodeAt(0)); // Output: 72 (Unicode value for 'H')
+
+
+    19. fromCharCode(...codes): This static method returns a string created from the specified sequence of Unicode values. 
+      Example: console.log(String.fromCharCode(72, 101, 108, 108, 111)); // Output: "Hello"
+
+
+    20. localeCompare(compareString): This method compares two strings in the current locale and returns a number indicating whether the reference string comes before, after, or is the same as the compareString. 
+      Example: let str1 = "apple"; let str2 = "banana"; console.log(str1.localeCompare(str2)); // Output: -1 (because "apple" comes before "banana" in alphabetical order)
+
+
+    21. match(regex): This method retrieves the matches when matching a string against a regular expression. 
+      Example: let str = "The rain in Spain stays mainly in the plain"; console.log(str.match(/ain/g)); // Output: ["ain", "ain", "ain"]
+
+
+    22. search(regex): This method executes a search for a match between a regular expression and this String object. It returns the index of the first match, or -1 if no match was found. 
+      Example: let str = "The rain in Spain stays mainly in the plain"; console.log(str.search(/ain/)); // Output: 5 (index of the first occurrence of "ain")
+
+
+    23. matchAll(regex): This method returns an iterator of all results matching a string against a regular expression, including capturing groups. 
+      Example: let str = "The rain in Spain stays mainly in the plain"; console.log([...str.matchAll(/ain/g)]); // Output: [["ain", index: 5], ["ain", index: 14], ["ain", index: 28]]
+
+
+    24. padStart(targetLength, padString): This method pads the current string with another string (repeated, if needed) so that the resulting string reaches a given length. The padding is applied from the start of the current string. 
+      Example: let str = "5"; console.log(str.padStart(3, "0")); // Output: "005"
+
+
+    25. padEnd(targetLength, padString): This method pads the current string with another string (repeated, if needed) so that the resulting string reaches a given length. The padding is applied from the end of the current string. 
+      Example: let str = "5"; console.log(str.padEnd(3, "0")); // Output: "500"
+
+
+    26. toLocaleUpperCase(): This method returns the calling string value converted to uppercase, according to any locale-specific case mappings. 
+      Example: let str = "i"; console.log(str.toLocaleUpperCase('tr')); // Output: "İ" (Turkish locale)
+
+
+    27. toLocaleLowerCase(): This method returns the calling string value converted to lowercase, according to any locale-specific case mappings. 
+      Example: let str = "I"; console.log(str.toLocaleLowerCase('tr')); // Output: "ı" (Turkish locale)
+
+
+    28. normalize(form): This method returns the Unicode Normalization Form of the string. 
+      Example: let str = "e\u0301"; console.log(str.normalize('NFC')); // Output: "é" (composed form)
+
+
+    29. codePointAt(index): This method returns a non-negative integer that is the Unicode code point value at the given position. 
+      Example: let str = "𠮷"; console.log(str.codePointAt(0)); // Output: 134071 (Unicode code point for '𠮷
+
+
+
+  String static methods:
+
+    1. fromCharCode(...codes): This static method returns a string created from the specified sequence of Unicode values. 
+      Example: console.log(String.fromCharCode(72, 101, 108, 108, 111)); // Output: "Hello"
+    
+    2. fromCodePoint(...codePoints): This static method returns a string created by using the specified sequence of code points. 
+      Example: console.log(String.fromCodePoint(134071)); // Output: "𠮷"
+
+
+    3. raw(template, ...substitutions): This static method is a tag function of template literals. It returns a string created from a raw template string, where backslashes are not processed as escape characters.
+      Example: console.log(String.raw`Hello\nWorld`); // Output: "Hello\\World" (the backslash is treated as a literal character)
+
+    
+These properties and methods allow developers to effectively manipulate and work with strings in JavaScript.

@@ -1,0 +1,23 @@
+What is data type in general?
+
+  A data type is category of a value that decides what operations can be done on it. For example, we can perform mathematical operations on numerical data type, concatenate strings on character data type, and evaluate boolean values in logical expressions.
+
+  JavaScript is a dynamical typed language, so the data type is chosen automatically based on the value assigned to a variable.
+  
+  It has primitive types such as number, string, boolean, undefined, null, symbol, and BigInt, and non-primitive types are objects and arrays.
+
+  In primary data types, we have:
+
+  1. Number: Represents both integer and floating-point numbers. Example: 42, 3.14
+  2. String: Represents sequence of characters enclosed in single or double quotes. Example: 'Hello, World!', "JavaScript"
+  3. Boolean: Represents a logical entity that can have two values: true or false.
+  4. Undefined: Represents a variable that has been declared but not assigned a value.
+  5. Null: Represents the intentional absence of value.
+  6. Symbol: Represents a unique and immutable primitive value, often used as object key.
+  7. BigInt: Represents integers with arbitrary precision, allowing for the representation of very large numbers beyond the safe integer limit for the Number type.
+
+In non-primitive data types, we have:
+
+  1. Object: Represents a collection of key-value pairs, where the keys are strings (or Symbols) and the values can be of any data type, including other objects. Objects are used to store more complex data structures.
+
+  2. Array: A special type of object that represents an ordered collection of values, which can be of any data type. Arrays are used to store lists of items.

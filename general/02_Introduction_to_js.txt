@@ -1,0 +1,3 @@
+What is programming in general?
+
+  Computer programming is a medium for us to communicate with computers. Just like we use 'Hindi' or 'English' to communicate with each other, we use programming languages to give instructions to a computer.
